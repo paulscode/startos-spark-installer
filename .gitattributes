@@ -1,0 +1,7 @@
+# Shell scripts must keep Unix line endings; Windows scripts get Windows ones.
+*.sh   text eol=lf
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.md   text
+*.stl  binary
+*.step -text
